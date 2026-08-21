@@ -12,3 +12,9 @@ db.sqlite3
 staticfiles/
 *.pyc
 __pycache__/
+
+
+
+
+
+# postgresql://logistic_db_wnsb_user:tnt7lHY6BdHtL3wdsaTRMBglRITrcTrw@dpg-da43ftf10e5c73ao0i40-a/logistic_db_wnsb
